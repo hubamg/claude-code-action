@@ -17,30 +17,35 @@ jobs:
     uses: ./.github/workflows/ci.yml
 
   test-base-action:
+    if: github.repository == 'anthropics/claude-code-action'
     permissions:
       contents: read
       id-token: write
     uses: ./.github/workflows/test-base-action.yml
 
   test-custom-executables:
+    if: github.repository == 'anthropics/claude-code-action'
     permissions:
       contents: read
       id-token: write
     uses: ./.github/workflows/test-custom-executables.yml
 
   test-mcp-servers:
+    if: github.repository == 'anthropics/claude-code-action'
     permissions:
       contents: read
       id-token: write
     uses: ./.github/workflows/test-mcp-servers.yml
 
   test-settings:
+    if: github.repository == 'anthropics/claude-code-action'
     permissions:
       contents: read
       id-token: write
     uses: ./.github/workflows/test-settings.yml
 
   test-structured-output:
+    if: github.repository == 'anthropics/claude-code-action'
     permissions:
       contents: read
       id-token: write
