@@ -20,7 +20,7 @@ env:
 jobs:
   test-mcp-integration:
     # Skip on fork PRs since they can't mint the OIDC token used for Claude API auth
-    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    if: github.repository == 'anthropics/claude-code-action'
     runs-on: ubuntu-24.04-firewall
     steps:
       - name: Checkout repository
@@ -102,7 +102,7 @@ jobs:
 
   test-mcp-config-flag:
     # Skip on fork PRs since they can't mint the OIDC token used for Claude API auth
-    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    if: github.repository == 'anthropics/claude-code-action'
     runs-on: ubuntu-24.04-firewall
     steps:
       - name: Checkout repository
